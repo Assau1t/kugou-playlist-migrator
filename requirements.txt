@@ -1,0 +1,6 @@
+requests>=2.31.0
+qrcode>=7.4.2
+Pillow>=10.0.0
+opencc-python-reimplemented>=0.1.7
+qqmusic-api-python>=0.9.0
+pytest>=8.0.0

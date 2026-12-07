@@ -1,0 +1,10 @@
+{
+  "name": "netease-local-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local loopback server wrapper for @neteasecloudmusicapienhanced/api",
+  "main": "server.js",
+  "dependencies": {
+    "@neteasecloudmusicapienhanced/api": "^4.41.1"
+  }
+}

@@ -1,0 +1,28 @@
+# Runtime outputs, personal exports, match caches, and sessions (NEVER commit)
+output/
+*.png
+*.log
+.env
+.env.*
+*session*.json
+
+# Third-party local Node API services (installed via `python -m src.cli setup`)
+vendor/KuGouMusicApi/
+vendor/netease-api/node_modules/
+vendor/netease-api/package-lock.json
+
+# Python / Pytest / Virtualenv
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
